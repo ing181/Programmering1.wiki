@@ -33,4 +33,8 @@ string kan hanteras genom index<br>
 **Problem vid inmatning från tangentborde**t<br>
 `string namn;`<br>
 `cin >> namn; // Inmatning från tangentbordet`<br>
-Matar du in något som innehåller ett mellanslag, 
+Matar du in något som innehåller ett mellanslag, avbryts inmatningen när du kommer till mellanslaget (blanktecken).<br>
+EX:<br>
+`cin >> namn`<br>
+`Kalle Karlsson // Användarenmatar in Kalle Karlsson`<br>
+`cout << namn // Kalle matas ut`<br>
