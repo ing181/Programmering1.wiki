@@ -17,8 +17,9 @@
 
 `// Leta efter en delsträng, ett returnerat heltal anger positionen av första tecknet i delsträngn. Hittas inte`<br>
 `// delsträngen returneras -1`<br>
-`s.find("ej"); // returnerar 1`<br>
-`s.find('em'); // returnerar -1`<br>
+`s.find("ej"); // returnerar 1`<br> // Flera tecken, en sträng dubbla citattecken
+`s.find('e'); // returnerar 1`<br> // Ett tecken enkla citattecken
+`s.find("em"); // returnerar -1`<br>
 
 `// Plocka ut delsträngar ur en sträng`<br>
 `string delstring = s.substr(1,2); // delstring plockar ut från position 1 och 2 stycken tecken. `<br>
