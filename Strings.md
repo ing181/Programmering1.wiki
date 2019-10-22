@@ -26,4 +26,5 @@
                                   `// Får innehållet "ej"`<br>
 
 
+**Problem vid inmatning från tangentborde**t<br>
 
