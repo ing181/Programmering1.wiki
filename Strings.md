@@ -1,28 +1,28 @@
 `#include <string>`
 
-`string s, s1; // Deklaration`
-`s = "Hej";  // Tilldelas ett värde`
-`s1 = " du!";`
+`string s, s1; // Deklaration`<br>
+`s = "Hej";  // Tilldelas ett värde`<br>
+`s1 = " du!";`<br>
 
-`// Konketenering (ihopslagning)`
-`string s2 = s+s1+" Pelle!"  // + tecknet används för att slå ihop c++ strängar (string)`
+`// Konketenering (ihopslagning)`<br>
+`string s2 = s+s1+" Pelle!"  // + tecknet används för att slå ihop c++ strängar (string)`<br>
 
-`// Kollar hur många tecken det finns i strängen. Returnerar ett heltal som anger antalet tecken`
-`int antal = s.size(); // antal tilldelas heltalet 3 `
+`// Kollar hur många tecken det finns i strängen. Returnerar ett heltal som anger antalet tecken`<br>
+`int antal = s.size(); // antal tilldelas heltalet 3 `<br>
 
-`// Leta efter ett speciellt tecken, ett returnerat heltal anger positionen. Hittas inte`
-`// tecknet returneras -1`
-`s.find('e'); // returnerar 1`
-`s.find('p'); // returnerar -1`
+`// Leta efter ett speciellt tecken, ett returnerat heltal anger positionen. Hittas inte`<br>
+`// tecknet returneras -1`<br>
+`s.find('e'); // returnerar 1`<br>
+`s.find('p'); // returnerar -1`<br>
 
-`// Leta efter en delsträng, ett returnerat heltal anger positionen av första tecknet i delsträngn. Hittas inte`
-`// delsträngen returneras -1`
-`s.find("ej"); // returnerar 1`
-`s.find('em'); // returnerar -1`
+`// Leta efter en delsträng, ett returnerat heltal anger positionen av första tecknet i delsträngn. Hittas inte`<br>
+`// delsträngen returneras -1`<br>
+`s.find("ej"); // returnerar 1`<br>
+`s.find('em'); // returnerar -1`<br>
 
-`// Plocka ut delsträngar ur en sträng`
-`string delstring = s.substr(1,2); // delstring plockar ut från position 1 och 2 stycken tecken. `
-                                  `// Får innehållet "ej"`
+`// Plocka ut delsträngar ur en sträng`<br>
+`string delstring = s.substr(1,2); // delstring plockar ut från position 1 och 2 stycken tecken. `<br>
+                                  `// Får innehållet "ej"`<br>
 
 
 
