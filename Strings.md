@@ -24,6 +24,7 @@
 `// Plocka ut delsträngar ur en sträng`<br>
 `string delstring = s.substr(1,2); // delstring plockar ut från position 1 och 2 stycken tecken. `<br>
                                   `// Får innehållet "ej"`<br>
+
 string kan hanteras genom index<br>
 `string test = "Superettan";`<br>
 `cout << test[2]; // Skriver ut p på skärmen`<br>
