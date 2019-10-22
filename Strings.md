@@ -39,4 +39,5 @@ EX:<br>
 `Kalle Karlsson // Användaren matar in Kalle Karlsson`<br>
 `cout << namn // Kalle matas ut`<br>
 Lösning<br>
-`getline(cin, namn); // inmatning från cin (tangentbordet) till variabeln namn. Kalle karlsson matas in`<br>
+`getline(cin, namn); // inmatning från cin (tangentbordet) till variabeln namn. Kalle Karlsson matas in`<br>
+getline läser in en hel rad, tills nyradstecknet (\n) påträffas. När du trycker Enter skickas nyradstecknet och inmatningen avslutas.<br>
