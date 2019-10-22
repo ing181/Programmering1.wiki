@@ -36,5 +36,7 @@ string kan hanteras genom index<br>
 Matar du in något som innehåller ett mellanslag, avbryts inmatningen när du kommer till mellanslaget (blanktecken).<br>
 EX:<br>
 `cin >> namn`<br>
-`Kalle Karlsson // Användarenmatar in Kalle Karlsson`<br>
+`Kalle Karlsson // Användaren matar in Kalle Karlsson`<br>
 `cout << namn // Kalle matas ut`<br>
+Lösning<br>
+`getline(cin, namn); // inmatning från cin (tangentbordet) till variabeln namn. Kalle karlsson matas in`<br>
