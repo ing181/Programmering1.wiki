@@ -15,8 +15,8 @@ Leta efter ett speciellt tecken, ett returnerat heltal anger positionen. Hittas 
 `s.find('p'); // returnerar -1`<br>
 
 Leta efter en delsträng, ett returnerat heltal anger positionen av första tecknet i delsträngn. Hittas inte delsträngen returneras -1<br>
-`s.find("ej"); // returnerar 1`<br> // Flera tecken, en sträng dubbla citattecken<br>
-`s.find('e'); // returnerar 1`<br> // Ett tecken enkla citattecken<br>
+`s.find("ej"); // returnerar 1 // Flera tecken, en sträng dubbla citattecken`<br>
+`s.find('e'); // returnerar 1 // Ett tecken enkla citattecken`<br>
 `s.find("em"); // returnerar -1`<br>
 
 Plocka ut delsträngar ur en sträng<br>
