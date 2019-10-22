@@ -1,1 +1,1 @@
-Programmering 1 Lerums Gymnasium
+Programmering 1 C++ Lerums Gymnasium
