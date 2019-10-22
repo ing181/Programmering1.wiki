@@ -8,5 +8,5 @@ EX:<br>
 falt tilldelas 10 olika värden<br>
 `for (int i=0; i<10; i++)`<br>
 `{`<br>
-    &nbsp; `falt[i] = i;`<br>
+&nbsp;&nbsp; `falt[i] = i;`<br>
 `}`<br>
