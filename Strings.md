@@ -27,4 +27,5 @@
 
 
 **Problem vid inmatning från tangentborde**t<br>
-
+`string namn;`<br>
+`cin >> namn; // Inmatning från tangentbordet`<br>
