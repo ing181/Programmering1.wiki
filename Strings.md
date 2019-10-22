@@ -4,24 +4,22 @@
 `s = "Hej";  // Tilldelas ett värde`<br>
 `s1 = " du!";`<br>
 
-`// Konketenering (ihopslagning)`<br>
+Konketenering (ihopslagning)<br>
 `string s2 = s+s1+" Pelle!"  // + tecknet används för att slå ihop c++ strängar (string)`<br>
 
-`// Kollar hur många tecken det finns i strängen. Returnerar ett heltal som anger antalet tecken`<br>
+Kollar hur många tecken det finns i strängen. Returnerar ett heltal som anger antalet tecken<br>
 `int antal = s.size(); // antal tilldelas heltalet 3 `<br>
 
-`// Leta efter ett speciellt tecken, ett returnerat heltal anger positionen. Hittas inte`<br>
-`// tecknet returneras -1`<br>
+Leta efter ett speciellt tecken, ett returnerat heltal anger positionen. Hittas inte tecknet returneras -1<br>
 `s.find('e'); // returnerar 1`<br>
 `s.find('p'); // returnerar -1`<br>
 
-`// Leta efter en delsträng, ett returnerat heltal anger positionen av första tecknet i delsträngn. Hittas inte`<br>
-`// delsträngen returneras -1`<br>
+Leta efter en delsträng, ett returnerat heltal anger positionen av första tecknet i delsträngn. Hittas inte delsträngen returneras -1<br>
 `s.find("ej"); // returnerar 1`<br> // Flera tecken, en sträng dubbla citattecken
 `s.find('e'); // returnerar 1`<br> // Ett tecken enkla citattecken
 `s.find("em"); // returnerar -1`<br>
 
-`// Plocka ut delsträngar ur en sträng`<br>
+Plocka ut delsträngar ur en sträng<br>
 `string delstring = s.substr(1,2); // delstring plockar ut från position 1 och 2 stycken tecken. `<br>
                                   `// Får innehållet "ej"`<br>
 
