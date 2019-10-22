@@ -45,6 +45,6 @@ Efter inmatning med<br>
 ligger nyradstecknet ligger kvar, vilket orsakar nästa problem.<br>
 Nu ligger nyradstecknet först, i vad som kallas tangentbordsbufferten. Om vi använder getline kommer inget att matas in. nyradstecknet ligger först så inmatningen avbryts direkt.<br>
 Lösning<br>
-`cin.ignore(1000,'\n');`<br>
+`cin.ignore(1000,'\n');`<br><br>
 Detta "rensar tangentbordsbufferten", tar bort nyradstecknet. Nu går det att använda `getline` igen.<br>
 ![DevC++](https://github.com/ing181/Programmering1/blob/master/bild/ignore.png)
