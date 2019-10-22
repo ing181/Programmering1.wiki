@@ -24,8 +24,12 @@
 `// Plocka ut delsträngar ur en sträng`<br>
 `string delstring = s.substr(1,2); // delstring plockar ut från position 1 och 2 stycken tecken. `<br>
                                   `// Får innehållet "ej"`<br>
-
+string kan hanteras genom index<br>
+`string test = "Superettan";`<br>
+`cout << test[2]; // Skriver ut p på skärmen`<br>
+`char bokstav = test[0] // Tilldelar bakstav värdet 'S'`<br>
 
 **Problem vid inmatning från tangentborde**t<br>
 `string namn;`<br>
 `cin >> namn; // Inmatning från tangentbordet`<br>
+Matar du in något som innehåller ett mellanslag, 
