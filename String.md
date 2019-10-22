@@ -40,8 +40,10 @@ Lösning<br>
 `getline(cin, namn); // inmatning från cin (tangentbordet) till variabeln namn. Kalle Karlsson matas in`<br>
 getline läser in en hel rad, tills nyradstecknet (`'\n'`) påträffas. När du trycker Enter skickas dina inmatade tecken iväg fram till nyradstecknet och inmatningen avslutas.<br>
 
-nyradstecknet ligger kvar, vilket orsakar nästa problem.<br>
-Nu ligger nyradstecknet först, i vad som kallas tangentbordsbufferten. Om vi använder getline igen kommer inget att matas in. nyradstecknet ligger först så inmatningen avbryts direkt.<br>
+Efter inmatning med<br>
+`cin >> variabel;`<br>
+ligger nyradstecknet ligger kvar, vilket orsakar nästa problem.<br>
+Nu ligger nyradstecknet först, i vad som kallas tangentbordsbufferten. Om vi använder getline kommer inget att matas in. nyradstecknet ligger först så inmatningen avbryts direkt.<br>
 Lösning<br>
 `cin.ignore(1000,'\n');`<br>
 Detta "rensar tangentbordsbufferten", tar bort nyradstecknet. Nu går det att använda `getline` igen.<br>
