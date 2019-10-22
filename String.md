@@ -47,3 +47,4 @@ Nu ligger nyradstecknet först, i vad som kallas tangentbordsbufferten. Om vi an
 Lösning<br>
 `cin.ignore(1000,'\n');`<br>
 Detta "rensar tangentbordsbufferten", tar bort nyradstecknet. Nu går det att använda `getline` igen.<br>
+![DevC++](https://github.com/ing181/Programmering1/blob/master/bild/ignore.png)
