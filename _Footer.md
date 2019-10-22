@@ -1,1 +1,1 @@
-Programmering 1 NA3TE3BPRRPRR01 Lerums Gymnasium
+Programmering 1 Lerums Gymnasium
