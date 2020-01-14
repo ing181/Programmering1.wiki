@@ -23,3 +23,9 @@ RÄTT!<br>
 `const int antal = 4;`<br>
 `int falt[antal];`<br>
 
+<br>
+
+## Lösning<br>
+`int antal = 4;`<br>
+`int *falt = new int[antal]`;
+
