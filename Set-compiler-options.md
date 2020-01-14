@@ -10,4 +10,5 @@ och klistra in detta:<br>
 
 `-Werror -Wall -Wextra -pedantic -Wcast-align -Wcast-qual -Wctor-dtor-privacy -Wdisabled-optimization -Wformat=2 -Winit-self -Wlogical-op -Wmissing-include-dirs -Wnoexcept -Wold-style-cast -Woverloaded-virtual -Wredundant-decls -Wshadow -Wsign-promo -Wstrict-null-sentinel -Wstrict-overflow=5 -Wundef -Wno-unused -Wno-variadic-macros -Wno-parentheses -fdiagnostics-show-option`
 
+## Du slipper till exempel detta fel<br>
 <img src="https://github.com/ing181/Programmering1/blob/master/bild/variable_length_array2.png" alt="Compiler error"><br>
