@@ -5,7 +5,7 @@ För att få så bra hjälp som möjligt av kompilatorn kan man ange olika villk
 Gå till `"Tools" -> "Compiler options...`"<br>
 
 <img src="https://github.com/ing181/Programmering1/blob/master/bild/compiler_options.png" alt="Compiler Options"><br>
-_kryssa i "Add the following commands when calling the compiler."_<br>
+kryssa i _"Add the following commands when calling the compiler."_<br>
 och klistra in detta:<br>
 
 `-Werror -Wall -Wextra -pedantic -Wcast-align -Wcast-qual -Wctor-dtor-privacy -Wdisabled-optimization -Wformat=2 -Winit-self -Wlogical-op -Wmissing-include-dirs -Wnoexcept -Wold-style-cast -Woverloaded-virtual -Wredundant-decls -Wshadow -Wsign-promo -Wstrict-null-sentinel -Wstrict-overflow=5 -Wundef -Wno-unused -Wno-variadic-macros -Wno-parentheses -fdiagnostics-show-option`
