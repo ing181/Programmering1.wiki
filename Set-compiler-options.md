@@ -12,3 +12,13 @@ och klistra in detta:<br>
 
 ## Du slipper till exempel detta fel<br>
 <img src="https://github.com/ing181/Programmering1/blob/master/bild/variable_length_array2.png" alt="Compiler error"><br>
+
+Alla variabler måste definieras innan kompileringen<br>
+FEL!<br>
+`int antal = 4;`
+`int falt[antal];`<br>
+
+RÄTT!<br>
+`const int antal = 4;`
+`int falt[antal];`<br>
+
