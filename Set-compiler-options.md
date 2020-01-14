@@ -25,7 +25,7 @@ RÄTT!<br>
 
 <br>
 
-## Lösning<br>
+## Lösning (Kursen Programmering 2, C++)<br>
 `int antal = 4;`<br>
 `int *falt = new int[antal]`;
 
