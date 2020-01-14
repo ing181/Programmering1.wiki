@@ -12,6 +12,7 @@ och klistra in detta:<br>
 
 ## Du slipper till exempel detta fel<br>
 <img src="https://github.com/ing181/Programmering1/blob/master/bild/variable_length_array2.png" alt="Compiler error"><br>
+_variable size arrays) are forbidden in C++_<br>
 
 Alla variabler måste definieras innan kompileringen<br>
 FEL!<br>
