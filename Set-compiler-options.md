@@ -15,10 +15,10 @@ och klistra in detta:<br>
 
 Alla variabler måste definieras innan kompileringen<br>
 FEL!<br>
-`int antal = 4;`
+`int antal = 4;`<br>
 `int falt[antal];`<br>
 
 RÄTT!<br>
-`const int antal = 4;`
+`const int antal = 4;`<br>
 `int falt[antal];`<br>
 
